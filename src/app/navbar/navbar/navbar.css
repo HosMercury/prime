@@ -1,0 +1,61 @@
+:host {
+  display: block;
+}
+
+.navbar {
+  border-radius: 0;
+  border: none;
+  padding-inline: 1.5rem;
+  border-bottom: 1px solid gray;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.logo-main {
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-weight: 600; /* a bit lighter than 700 */
+  letter-spacing: 0.06em;
+}
+
+.logo-sub {
+  opacity: 0.6;
+  font-weight: 500;
+  font-weight: 400;
+}
+
+.mode-toggle .p-button-label {
+  font-weight: 500;
+}
+
+.navbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.user-chip {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.2rem 0.8rem;
+  border-radius: 9999px;
+  background-color: rgba(255, 255, 255, 0.04);
+}
+
+.user-chip .pi {
+  font-size: 0.9rem;
+}
+
+.user-name {
+  font-size: 0.85rem;
+  font-weight: 500;
+}

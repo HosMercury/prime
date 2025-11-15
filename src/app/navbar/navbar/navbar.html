@@ -1,0 +1,40 @@
+<p-menubar [model]="items" class="navbar">
+  <!-- Left: logo -->
+  <ng-template #start>
+    <a routerLink="/" class="logo">
+      <span class="logo-main">ONE</span><span class="logo-sub">Klient</span>
+    </a>
+  </ng-template>
+
+  <!-- Right: dark/light toggle + user + sign out -->
+  <ng-template #end>
+    <div class="navbar-actions">
+      <!-- theme toggle -->
+      <p-button
+        class="mode-toggle"
+        [icon]="isDarkMode() ? 'pi pi-sun' : 'pi pi-moon'"
+        [rounded]="true"
+        [text]="true"
+        severity="contrast"
+        (onClick)="toggleDarkMode()"
+        aria-label="Toggle dark mode"
+      ></p-button>
+
+      <!-- user chip -->
+      <div class="user-chip">
+        <i class="pi pi-user"></i>
+        <span class="user-name">{{ username }}</span>
+      </div>
+
+      <!-- sign out -->
+      <p-button
+        class="signout-btn"
+        icon="pi pi-sign-out"
+        [text]="true"
+        severity="secondary"
+        aria-label="Sign out"
+        (onClick)="signOut()"
+      ></p-button>
+    </div>
+  </ng-template>
+</p-menubar>
